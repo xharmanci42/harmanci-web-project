@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "name": "Yusuf",
+      "info": {
+        "age": 21,
+        "city": "Bratislava"
+      }
+    },
+    {
+      "name": "Anna",
+      "info": {
+        "age": 20,
+        "city": "Trnava"
+      }
+    }
+  ]
+}

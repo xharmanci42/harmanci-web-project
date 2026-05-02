@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+  <a href="services.html">Services</a>
+  <a href="blog.html">Blog</a>
+</nav>
+
+<h1>Contact Us</h1>
+
+<form onsubmit="return validateForm()">
+
+  <input type="text" id="name" placeholder="Name"><br><br>
+
+  <input type="email" id="email" placeholder="Email"><br><br>
+
+  <textarea id="message" placeholder="Message"></textarea><br><br>
+
+  Gender:
+  <input type="radio" name="gender" value="male"> Male
+  <input type="radio" name="gender" value="female"> Female<br><br>
+
+  <input type="checkbox" id="terms"> Accept terms<br><br>
+
+  <button type="submit">Send</button>
+
+</form>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
